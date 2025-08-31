@@ -4,7 +4,7 @@ An ETL (Extract, Transform, Load) pipeline and interactive dashboard for trackin
 
 ## Why we need ETL?
 In today's world, data is produced through many APIs, databases, sensors,IoT devices and many others - this data is often incomplete, inconsistent,unstructured and raw.
-ETL is one of the ways to transforms this raw data into a clean, structured, and reliable format that businesses/organizations can use to make informed decisions.
+ETL is one of the ways that transforms this raw data into a clean, structured, and reliable format that businesses/organizations can use to make informed decisions.
 Without ETL, data remains unreliable, and essentially useless for meaningful analysis. It ensures data quality, enables historical tracking, and provides a single source of truth that powers everything from real-time dashboards to machine learning models.
 
 
